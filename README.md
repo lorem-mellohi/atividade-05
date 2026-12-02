@@ -1,7 +1,7 @@
 # Atividade 5 — Potenciômetro → Arduino → dashboard virtual
 
 **Componente:** CVMI – Comissionamento Virtual · **Turma:** STMI_6
-**Nome:** ____________________ · **Nº:** ____
+**Nome:** Gabriel Rodrigues de Almeida
 
 Movimentar um potenciômetro físico e verificar, em tempo real, a mesma posição no dashboard virtual. A atividade
 valida a cadeia **sensor → conversão A/D → comunicação serial → visualização**.
